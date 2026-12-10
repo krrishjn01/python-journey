@@ -1,0 +1,1 @@
+print("Hello! My MacBook is ready for python development!")
